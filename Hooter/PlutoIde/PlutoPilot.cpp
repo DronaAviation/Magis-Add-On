@@ -54,4 +54,5 @@ void plutoLoop ( void ) {
 void onLoopFinish ( void ) {
   // do your cleanup stuffs here
   beep_timer.reset ( );
+  GPIO.write ( Pin10, STATE_LOW );    // stop the beep
 }
