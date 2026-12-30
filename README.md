@@ -1,5 +1,7 @@
 # Magis Add-Ons for PRIMUSX
 
+This repository provides example code and prebuilt firmware (.hex) files for external modules (Add-Ons) compatible with the Magis drone firmware. Add-Ons include sensor modules, motor modules, and other peripheral extensions that enhance Magis-powered drones.
+
 Each add-on folder has:
 
 - `PlutoIde/`: `PlutoPilot.cpp` (the program) and `plutoide.ini` (the project settings).
