@@ -48,7 +48,8 @@ turns on. It has no reverse, because M5 to M8 spin one way only.
 
 - **LaserTag:** the block program takes off when Pin10 reads 0, so it needs a sensor that reads 1 when idle. The C++
   program detects the idle level itself.
-- **X-Hybrid:** the right wheel motor goes on M4, not M2, and M1 spins the other way for forward. If a wheel runs
+- **X-Hybrid and X-Rover:** the right wheel motor goes on M4, not M2. M1 spins in opposite directions for forward in the
+  two programs, because the motor wires are swapped on the rover, so do not swap their firmware files. If a wheel runs
   backward, swap its `_FWD` and `_REV` values in `PlutoPilot.cpp`.
 - **X-Ranging:** Magis has no built-in obstacle avoidance, so the program does it, with the MagisV2 values. The LED
   turns red if the lasers stop answering; obstacles are not avoided after that until a restart.

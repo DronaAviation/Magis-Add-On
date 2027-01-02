@@ -22,8 +22,8 @@ void plutoRxConfig ( void ) {
 // X-Hybrid: drives two wheel motors from the pitch, roll and throttle sticks.
 
 // Set these to match YOUR wiring so that "forward" (pitch > 1600) drives both wheels forward.
-#define M1_FWD CLOCK_WISE
-#define M1_REV ANTICLOCK_WISE
+#define M1_FWD ANTICLOCK_WISE
+#define M1_REV CLOCK_WISE
 #define M4_FWD CLOCK_WISE
 #define M4_REV ANTICLOCK_WISE
 
