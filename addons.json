@@ -1,0 +1,45 @@
+{
+  "version": "v2.1.0",
+  "firmwares": {
+    "PX_FLMSN": {
+      "filename": "PX_FLMSN_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_FLMSN_2.1.0.hex"
+    },
+    "PX_GLITE": {
+      "filename": "PX_GLITE_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_GLITE_2.1.0.hex"
+    },
+    "PX_HOOTR": {
+      "filename": "PX_HOOTR_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_HOOTR_2.1.0.hex"
+    },
+    "PX_IRSHD": {
+      "filename": "PX_IRSHD_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_IRSHD_2.1.0.hex"
+    },
+    "PX_LASRT": {
+      "filename": "PX_LASRT_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_LASRT_2.1.0.hex"
+    },
+    "PX_MCLAW": {
+      "filename": "PX_MCLAW_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_MCLAW_2.1.0.hex"
+    },
+    "PX_RxPPM": {
+      "filename": "PX_RxPPM_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_RxPPM_2.1.0.hex"
+    },
+    "PX_SKYBN": {
+      "filename": "PX_SKYBN_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_SKYBN_2.1.0.hex"
+    },
+    "PX_XHYBD": {
+      "filename": "PX_XHYBD_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_XHYBD_2.1.0.hex"
+    },
+    "PX_XRANG": {
+      "filename": "PX_XRANG_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_XRANG_2.1.0.hex"
+    }
+  }
+}
