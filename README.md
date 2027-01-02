@@ -28,6 +28,7 @@ Pin10 on the receiver port works as GPIO and PWM only. The add-ons that use the 
 | SkyBanner | PX_SKYBN | I2C on the Unibus: Pin6 (SDA), Pin7 (SCL) | No |
 | X-Ranging | PX_XRANG | Unibus: I2C, and Pin9, Pin10, Pin13, Pin15 for the four lasers | No |
 | X-Hybrid | PX_XHYBD | Motor ports M1 (left wheel) and M4 (right wheel) | No |
+| X-Rover | PX_XROVR | Motor ports M1 (left wheel) and M4 (right wheel) | No |
 
 Unibus power pins: 3.3 V is Pin20, GND is Pin11 and Pin12. Keep sensor signals at or below 3.3 V.
 
