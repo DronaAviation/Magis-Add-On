@@ -22,10 +22,10 @@ void plutoRxConfig ( void ) {
 // X-Hybrid: drives two wheel motors from the pitch, roll and throttle sticks.
 
 // Set these to match YOUR wiring so that "forward" (pitch > 1600) drives both wheels forward.
-#define M1_FWD ANTICLOCK_WISE
-#define M1_REV CLOCK_WISE
-#define M2_FWD CLOCK_WISE
-#define M2_REV ANTICLOCK_WISE
+#define M1_FWD CLOCK_WISE
+#define M1_REV ANTICLOCK_WISE
+#define M4_FWD CLOCK_WISE
+#define M4_REV ANTICLOCK_WISE
 
 // If roll feels reversed (stick right turns left), set to -1
 #define ROLL_SIGN ( +1 )    // or -1
@@ -36,14 +36,14 @@ void plutoRxConfig ( void ) {
 void plutoInit ( void ) {
   // Add your hardware initialization code here
   Motor.initReverseMotor ( M1 );
-  Motor.initReverseMotor ( M2 );
+  Motor.initReverseMotor ( M4 );
 }
 
 // The function is called once before plutoLoop when you activate Developer Mode
 void onLoopStart ( void ) {
   // do your one time stuffs here
   Motor.set ( M1, 1000 );    // minimum speed
-  Motor.set ( M2, 1000 );
+  Motor.set ( M4, 1000 );
 }
 
 /**
@@ -116,8 +116,8 @@ void plutoLoop ( void ) {
   if ( ( forward == 0 && turn == 0 ) || throttle == 0 ) {
     Motor.setDirection ( M1, M1_FWD );
     Motor.set ( M1, 1000 );
-    Motor.setDirection ( M2, M2_FWD );
-    Motor.set ( M2, 1000 );
+    Motor.setDirection ( M4, M4_FWD );
+    Motor.set ( M4, 1000 );
     return;
   }
 
@@ -143,11 +143,11 @@ void plutoLoop ( void ) {
 
   // Right motor
   if ( right_cmd >= 0 ) {
-    Motor.setDirection ( M2, M2_FWD );
-    Motor.set ( M2, ( int16_t ) ( 1000 + right_cmd ) );
+    Motor.setDirection ( M4, M4_FWD );
+    Motor.set ( M4, ( int16_t ) ( 1000 + right_cmd ) );
   } else {
-    Motor.setDirection ( M2, M2_REV );
-    Motor.set ( M2, ( int16_t ) ( 1000 + ( -right_cmd ) ) );
+    Motor.setDirection ( M4, M4_REV );
+    Motor.set ( M4, ( int16_t ) ( 1000 + ( -right_cmd ) ) );
   }
 }
 
@@ -155,5 +155,5 @@ void plutoLoop ( void ) {
 void onLoopFinish ( void ) {
   // do your cleanup stuffs here
   Motor.set ( M1, 1000 );    // minimum speed
-  Motor.set ( M2, 1000 );
+  Motor.set ( M4, 1000 );
 }
