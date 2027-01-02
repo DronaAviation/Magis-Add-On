@@ -40,6 +40,14 @@
     "PX_XRANG": {
       "filename": "PX_XRANG_2.1.0.hex",
       "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_XRANG_2.1.0.hex"
+    },
+    "PX_HOVER": {
+      "filename": "PX_HOVER_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_HOVER_2.1.0.hex"
+    },
+    "PX_XROVR": {
+      "filename": "PX_XROVR_2.1.0.hex",
+      "url": "https://github.com/DronaAviation/Magis-Add-On/releases/download/v2.1.0/PX_XROVR_2.1.0.hex"
     }
   }
 }
